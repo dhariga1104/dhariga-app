@@ -1,6 +1,6 @@
 import { BagItem, CategoryFilter, CustomerDetails, Product, TrustBadge } from '../types';
 
-export const DHARIGA_WHATSAPP_NUMBER = '919820411890';
+export const DHARIGA_WHATSAPP_NUMBER = '917010105941';
 export const FREE_DELIVERY_THRESHOLD = 1999;
 export const STANDARD_DELIVERY_FEE = 99;
 
@@ -66,7 +66,6 @@ export const TRUST_BADGES: TrustBadge[] = [
 ];
 
 export const SIZE_GUIDE_ROWS = [
-  { size: 'XS', bust: '34"', waist: '28"', hip: '36"', length: '44"' },
   { size: 'S', bust: '36"', waist: '30"', hip: '38"', length: '44"' },
   { size: 'M', bust: '38"', waist: '32"', hip: '40"', length: '45"' },
   { size: 'L', bust: '40"', waist: '34"', hip: '42"', length: '45"' },
@@ -76,20 +75,20 @@ export const SIZE_GUIDE_ROWS = [
 
 export const PRODUCTS: Product[] = [
   {
-    id: 'aarohi-chanderi',
+    id: 'dg-stk-001',
     itemCode: 'DG-STK-001',
-    name: 'Aarohi Rosewood Chanderi Kurti',
-    subtitle: 'Handwoven Chanderi silk with antique zari cuffs',
+    name: 'Crimson Raw Cotton Silk Straight Kurti',
+    subtitle: 'Pure raw cotton silk with scalloped neckline & woven buttis',
     category: 'Stitched Kurtis',
     tags: ['Stitched Kurtis'],
-    price: 2290,
-    originalPrice: 2690,
-    image: '/src/assets/images/kurti_rosewood_chanderi_1796706089927.jpg',
+    price: 799,
+    originalPrice: 1299,
+    image: '/dg-stk-001.jpg',
     imagePosition: 'object-top',
-    fabric: 'Pure Chanderi Silk-Cotton with Mulmul Lining',
-    craft: 'Woven muted gold zari neckline & sleeve cuff border',
-    fit: 'Tailored straight silhouette, three-quarter sleeves, side slits',
-    care: 'Dry clean recommended for lasting zari sheen',
+    fabric: 'Pure Raw Cotton Silk (Lightweight & Breathable)',
+    craft: 'All-over subtle woven gold & ivory motifs with scalloped neckline',
+    fit: 'Tailored straight silhouette, elbow-length sleeves, calf-length with side slits',
+    care: 'Gentle hand wash separately in cold water; dry in shade',
     dispatch: 'Dispatches in 2–3 business days',
     description:
       'Cut in luminous dusty-rosewood Chanderi silk-cotton, the Aarohi stitched kurti pairs an architectural mandarin placket with fine antique-gold woven cuffs. Lined in whisper-soft mulmul for effortless workday-to-evening poise.',
