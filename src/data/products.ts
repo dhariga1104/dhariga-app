@@ -89,10 +89,10 @@ export const PRODUCTS: Product[] = [
     craft: 'All-over subtle woven gold & ivory motifs with scalloped neckline',
     fit: 'Tailored straight silhouette, elbow-length sleeves, calf-length with side slits',
     care: 'Gentle hand wash separately in cold water; dry in shade',
-    dispatch: 'Dispatches in 2–3 business days',
+    dispatch: 'Dispatches in 4–7 business days',
     description:
-      'Cut in luminous dusty-rosewood Chanderi silk-cotton, the Aarohi stitched kurti pairs an architectural mandarin placket with fine antique-gold woven cuffs. Lined in whisper-soft mulmul for effortless workday-to-evening poise.',
-    availableSizes: ['XS', 'S', 'M', 'L', 'XL', 'XXL', 'Custom Fit'],
+      'Crafted in breathable pure raw cotton silk, this deep crimson straight kurti features a graceful scalloped neckline and subtle all-over woven gold and ivory buttis. Tailored with elbow-length sleeves and a crisp straight fit for effortless everyday elegance and festive poise.',
+    availableSizes: ['S', 'M', 'L', 'XL', 'XXL', 'Custom Fit'],
     highlight: 'Bestseller',
   },
   {
