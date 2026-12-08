@@ -1,0 +1,8 @@
+{
+  "name": "DHARIGA — Wear Your Freedom",
+  "description": "Mobile-first boutique e-commerce app for DHARIGA, an Indian women's wear brand specializing in handcrafted stitched kurtis, designer wear, and custom-fit tailoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
