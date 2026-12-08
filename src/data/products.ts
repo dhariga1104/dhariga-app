@@ -83,7 +83,7 @@ export const PRODUCTS: Product[] = [
     tags: ['Stitched Kurtis'],
     price: 799,
     originalPrice: 1299,
-    image: 'src/assets/images/dg-stk-001.jpeg',
+    image: 'src/assets/images/dg-stk-001.jpg',
     imagePosition: 'object-top',
     fabric: 'Pure Raw Cotton Silk (Lightweight & Breathable)',
     craft: 'All-over subtle woven gold & ivory motifs with scalloped neckline',
